@@ -1,0 +1,10 @@
+datasets
+sentence-transformers
+faiss-cpu
+rank-bm25
+spacy
+scikit-learn
+pyyaml
+tqdm
+numpy
+pandas
